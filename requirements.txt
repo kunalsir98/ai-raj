@@ -1,0 +1,9 @@
+langchain_community
+langchain_core
+langchain_huggingface
+langchain_chroma
+groq
+python-dotenv
+ipykernel 
+langchain-groq
+streamlit
