@@ -7,3 +7,4 @@ python-dotenv
 ipykernel 
 langchain-groq
 streamlit
+sentence-transformers
